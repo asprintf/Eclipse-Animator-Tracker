@@ -1,9 +1,9 @@
 {
   "assetId": 86116556258301,
   "name": "Eclipse Animator",
-  "version": "v1.099",
-  "tag": "v1099",
-  "lastUpdated": "2026-12-21T01:32:23.092Z",
+  "version": "v1.0991",
+  "tag": "v10991",
+  "lastUpdated": "2026-12-24T23:32:12.194Z",
   "history": [
     {
       "version": "v1.0974",
@@ -116,6 +116,13 @@
       "updated": "2026-12-21T01:32:23.092Z",
       "type": "release",
       "recordedAt": "2026-12-21T06:57:36.990893+00:00"
+    },
+    {
+      "version": "v1.0991",
+      "tag": "v10991",
+      "updated": "2026-12-24T23:32:12.194Z",
+      "type": "release",
+      "recordedAt": "2026-12-24T23:41:18.940167+00:00"
     }
   ]
 }
